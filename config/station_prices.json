@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-21",
+  "updated": "2026-12-22",
   "validity": "",
   "source": "cijenegoriva.info + hak.hr",
   "stations": [
@@ -7,12 +7,12 @@
       "id": "ina",
       "name": "INA",
       "url": "https://www.ina.hr",
-      "updated": "2026-12-21",
+      "updated": "2026-12-22",
       "fuels": [
         {
           "name": "Eurosuper 95",
           "type": "es95",
-          "price": 1.69
+          "price": 1.55
         },
         {
           "name": "Eurosuper 100",
@@ -22,12 +22,12 @@
         {
           "name": "Eurodizel",
           "type": "eurodizel",
-          "price": 1.7
+          "price": 1.67
         },
         {
           "name": "Autoplin (LPG)",
           "type": "lpg",
-          "price": 1.13
+          "price": 1.12
         }
       ]
     },
@@ -35,12 +35,12 @@
       "id": "lukoil",
       "name": "Lukoil",
       "url": "https://www.lukoil.hr",
-      "updated": "2026-12-21",
+      "updated": "2026-12-22",
       "fuels": [
         {
           "name": "Eurosuper 95",
           "type": "es95",
-          "price": 1.72
+          "price": 1.71
         },
         {
           "name": "Eurosuper 100",
@@ -50,12 +50,12 @@
         {
           "name": "Eurodizel",
           "type": "eurodizel",
-          "price": 1.7
+          "price": 1.67
         },
         {
           "name": "Autoplin (LPG)",
           "type": "lpg",
-          "price": 1.1
+          "price": 1.09
         }
       ]
     },
@@ -63,12 +63,12 @@
       "id": "petrol",
       "name": "Petrol",
       "url": "https://www.petrol.hr",
-      "updated": "2026-12-21",
+      "updated": "2026-12-22",
       "fuels": [
         {
           "name": "Eurosuper 95",
           "type": "es95",
-          "price": 1.56
+          "price": 1.55
         },
         {
           "name": "Eurosuper 100",
@@ -78,12 +78,12 @@
         {
           "name": "Eurodizel",
           "type": "eurodizel",
-          "price": 1.7
+          "price": 1.67
         },
         {
           "name": "Autoplin (LPG)",
           "type": "lpg",
-          "price": 1.13
+          "price": 1.12
         }
       ]
     },
@@ -91,22 +91,22 @@
       "id": "shell",
       "name": "Shell",
       "url": "https://www.shell.hr",
-      "updated": "2026-12-21",
+      "updated": "2026-12-22",
       "fuels": [
         {
           "name": "Eurosuper 95",
           "type": "es95",
-          "price": 1.56
+          "price": 1.55
         },
         {
           "name": "Eurosuper 100",
           "type": "es100",
-          "price": 2.17
+          "price": 2.16
         },
         {
           "name": "Eurodizel",
           "type": "eurodizel",
-          "price": 1.7
+          "price": 1.67
         },
         {
           "name": "Autoplin (LPG)",
@@ -119,12 +119,12 @@
       "id": "tifon",
       "name": "Tifon",
       "url": "https://tifon.hr",
-      "updated": "2026-12-21",
+      "updated": "2026-12-22",
       "fuels": [
         {
           "name": "Eurosuper 95",
           "type": "es95",
-          "price": 1.56
+          "price": 1.55
         },
         {
           "name": "Eurosuper 100",
@@ -134,12 +134,12 @@
         {
           "name": "Eurodizel",
           "type": "eurodizel",
-          "price": 1.7
+          "price": 1.67
         },
         {
           "name": "Autoplin (LPG)",
           "type": "lpg",
-          "price": 1.1
+          "price": 1.09
         }
       ]
     }
